@@ -1,103 +1,123 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mahesh Rampuram, Principal Android Architect</title>
-<meta name="claude:search" content="Portfolio website of Mahesh Rampuram, Principal Android Architect. It has a monogram logo, an animated highlights reel, selected work, a career timeline and contact links, with scroll animations.">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Mahesh Rampuram, Android architect</title>
+<meta name="claude:search" content="Portfolio of Mahesh Rampuram, a principal Android architect and mobile platform leader. It shows an animated highlight reel, selected work, career history and contact links. It has a monogram logo and scroll animations.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f9ff;--ink:#141b3c;--mut:#515a7d;--line:#d5dbf0;--ac:#3346d3;--sun:#ffb629;--reel:#141b3c;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1430;--ink:#eef1ff;--mut:#aab2d6;--line:#2b356a;--ac:#9aa8ff;--reel:#232e78}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0e1430;--ink:#eef1ff;--mut:#aab2d6;--line:#2b356a;--ac:#9aa8ff;--reel:#232e78}
+:root{--bg:#eef3f1;--ink:#10262b;--mute:#4a6167;--acc:#5b3fd6;--line:#c5d3cf;--stage:#10262b;--on:#eef3f1;--sig:#c6f25c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0c1c20;--ink:#e6efec;--mute:#9db4b8;--acc:#ab98ff;--line:#294147;--stage:#173239;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0c1c20;--ink:#e6efec;--mute:#9db4b8;--acc:#ab98ff;--line:#294147;--stage:#173239;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Sora,system-ui,sans-serif}
-main,nav,footer{max-width:60rem;margin:auto;padding:0 1.25rem}
-a{color:var(--ac)}
-nav{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;gap:1rem;flex-wrap:wrap}
-nav a{margin-left:1rem;text-decoration:none}
-h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1.02;letter-spacing:-.04em;margin:3rem 0 1rem}
-h2{font-size:1.8rem;letter-spacing:-.02em;margin:5rem 0 1.5rem}
-h3{margin:0;font-size:1.1rem}
-p{max-width:40rem;margin:.5rem 0}
-.mut{color:var(--mut)}
-.btn{display:inline-block;background:var(--ac);color:var(--bg);padding:.7rem 1.2rem;border-radius:.4rem;text-decoration:none;margin:1rem .5rem 0 0}
-#reel{margin-top:3.5rem;background:var(--reel);color:var(--on);border-radius:1rem;min-height:19rem;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-#stat{font-size:clamp(3rem,13vw,7rem);font-weight:800;line-height:1;color:var(--sun)}
-.in{animation:in .7s cubic-bezier(.2,.8,.2,1)}
-@keyframes in{from{opacity:0;transform:translateY(2rem)}}
-#bar{height:4px;background:var(--sun);width:0;margin:1.5rem 0 .8rem}
-#bar.run{animation:fill 3.5s linear forwards}
-@keyframes fill{to{width:100%}}
-#reel.off #bar{animation-play-state:paused}
-button{align-self:flex-start;font:inherit;background:none;color:var(--on);border:1px solid var(--on);border-radius:.4rem;padding:.3rem 1rem;cursor:pointer}
-.row{border-top:1px solid var(--line);padding:1.4rem 0}
-#path{position:relative;padding-left:1.5rem}
-#path:before,#fill{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--line)}
-#fill{background:var(--sun);transform-origin:top;transform:scaleY(0)}
-.hide{opacity:0;transform:translateY(1.5rem)}
-.rv{transition:opacity .6s,transform .6s}
-footer{padding-top:2rem;padding-bottom:4rem}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<nav>
-<svg width="56" height="44" viewBox="0 0 56 44" role="img" aria-label="Mahesh Rampuram logo"><path d="M4 38V8l12 16L28 8v30M28 8h12a9 9 0 010 18H28m10 0l13 12" fill="none" stroke="var(--ac)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="7" r="4" fill="var(--sun)"/></svg>
+body{background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3,.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:20px;gap:12px}
+a{color:var(--acc);font-weight:600}
+nav a{margin-left:18px}
+svg.logo{width:56px;height:56px}
+.logo path{stroke-dasharray:200;animation:draw 1.6s ease both}
+@keyframes draw{from{stroke-dashoffset:200}}
+header{padding:72px 0 48px}
+h1{font-size:clamp(3rem,11vw,7.5rem);font-weight:800;letter-spacing:-.03em}
+header p{font-size:1.35rem;max-width:34em;margin-top:22px;color:var(--mute)}
+.reel{background:var(--stage);color:var(--on);border-radius:20px;overflow:hidden}
+.screen{position:relative;height:clamp(300px,45vw,440px)}
+.s{position:absolute;inset:0;padding:8%;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:.6s}
+.s.on{opacity:1;visibility:visible}
+.big{font-size:clamp(3.2rem,12vw,8rem);font-weight:800;color:var(--sig);transform:translateY(30px);transition:transform .8s}
+.s.on .big{transform:none}
+.s p{font-size:1.3rem;max-width:28em}
+.ctl{display:flex;gap:14px;align-items:center;padding:14px 20px}
+button{font:600 1rem "Source Sans 3",sans-serif;background:var(--sig);color:#10262b;border:0;border-radius:99px;padding:8px 18px;min-width:86px;cursor:pointer}
+.bar{flex:1;height:4px;background:#ffffff30}
+.bar i{display:block;height:100%;width:0;background:var(--sig)}
+section{padding-top:96px}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:28px}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.row h3{font-size:1.45rem}
+.row small{display:block;font-size:1rem;color:var(--mute);margin-top:6px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.app{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:14px}
+.app-art{flex:0 0 56px;height:56px;display:grid;place-items:center;border-radius:14px;background:var(--stage);color:var(--sig);font:800 1rem "Bricolage Grotesque",system-ui,sans-serif}
+.app h3{font-size:1.15rem}
+.app p{color:var(--mute);font-size:.95rem;margin-top:3px}
+.app-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.app-links a{font-size:.95rem}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:10px}}
+.js .r{opacity:0;transform:translateY(36px);transition:.7s}
+.js .r.in{opacity:1;transform:none}
+#prog{position:fixed;top:0;left:0;right:0;height:4px;padding-top:env(safe-area-inset-top,0px);background:var(--acc);transform-origin:left;transform:scaleX(0);z-index:9}
+footer{padding:110px 0 60px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .r{opacity:1;transform:none}}
+</style></head><body>
+<div id="prog"></div>
+<nav class="w">
+<svg class="logo" viewBox="0 0 64 64" role="img" aria-label="MR monogram"><rect width="64" height="64" rx="16" fill="#10262b"/><path d="M10 46V18l11 16 11-16v28" fill="none" stroke="#c6f25c" stroke-width="5"/><path d="M38 46V18h9c11 0 11 15 0 15h-9m9 0 9 13" fill="none" stroke="#eef3f1" stroke-width="5"/></svg>
 <div><a href="#work">Work</a><a href="#career">Career</a><a href="#contact">Contact</a></div>
 </nav>
-<main>
+<header class="w">
 <h1>Mahesh<br>Rampuram</h1>
-<p>Principal Android Architect in Bengaluru. I build Android apps, shared SDKs and the teams that ship them.</p>
-<p class="mut">16+ years of experience, including 10+ leading multi-disciplinary teams.</p>
-<a class="btn" href="#contact">Contact me</a>
-
-<section id="reel" aria-label="Highlights reel">
-<div id="slide"><div id="stat">99.9%</div><p id="cap">Crash-free sessions after a 5-week native Kotlin rebuild, up from 64%.</p></div>
-<div><div id="bar"></div><button id="play" type="button">Pause reel</button></div>
-</section>
-
-<h2 id="work">Selected work</h2>
-<div class="row rv"><h3>A consumer app that kept crashing</h3><p><b>Problem:</b> A hybrid app was 64% crash-free and took 3 seconds to launch.</p><p><b>What I did:</b> Led a 5-week rebuild in native Kotlin with MVVM, supporting Android API 21 and up.</p><p><b>Result:</b> 99.9% crash-free sessions, 1M+ downloads in 2.5 months and a 4.9★ rating.</p></div>
-<div class="row rv"><h3>Every squad integrating the same SDKs</h3><p><b>Problem:</b> Product teams repeated analytics and security integration work.</p><p><b>What I did:</b> Architected shared analytics, attribution and device security SDKs.</p><p><b>Result:</b> 60–70% less duplicate integration effort.</p></div>
-<div class="row rv"><h3>Slow checkout and payment fraud</h3><p><b>Problem:</b> Store and delivery flows depended on many partner systems.</p><p><b>What I did:</b> Led integrations with Pine Labs, Razorpay, Paytm, Ezetap, UPI and scanner-scales across 500+ stores.</p><p><b>Result:</b> A 20-item scan-to-invoice fell from 4 minutes to 2 seconds, and fake-GPS delivery fraud was eliminated.</p></div>
-<div class="row rv"><h3>QA holding back releases</h3><p><b>Problem:</b> Testing cycles were long.</p><p><b>What I did:</b> Led the build of a local MCP server and LLM test agent pipeline with context guardrails.</p><p><b>Result:</b> 87% automated test coverage and 80% shorter QA cycles.</p></div>
-<div class="row rv"><h3>Mobile standards across countries</h3><p><b>Problem:</b> Daimler teams in Germany, the US and Japan needed a shared way to build and release.</p><p><b>What I did:</b> Founded the AppFactory Center of Excellence and architected Daimler4You.</p><p><b>Result:</b> 17+ apps supported, with Daimler4You serving 65,000+ employees.</p></div>
-
-<h2 id="career">Career</h2>
-<div id="path"><span id="fill"></span>
-<div class="row rv"><h3>Principal Engineer and Head of Mobile CoC, EBO Mart</h3><p class="mut">August 2021 to present. Leading 11 engineers across Android, iOS and Flutter.</p></div>
-<div class="row rv"><h3>Principal Consultant, Daimler AG</h3><p class="mut">January 2016 to July 2021. Founded the AppFactory Center of Excellence, delivering 17+ apps.</p></div>
-<div class="row rv"><h3>Mobile Solutions L2, Sapient</h3><p class="mut">July 2010 to December 2015. Retail mobile systems in Bengaluru and Minneapolis.</p></div>
+<p>Principal Android architect and mobile platform leader in Bengaluru, with 16+ years building apps, shared SDKs and the teams behind them.</p>
+</header>
+<main class="w">
+<div class="reel" aria-label="Highlight reel">
+<div class="screen">
+<div class="s on"><div class="big">1M+</div><p>Downloads for a native Kotlin rebuild, at 4.9★ and 99.9% crash-free sessions.</p></div>
+<div class="s"><div class="big">60–70%</div><p>Less duplicate integration work, using shared analytics and security SDKs.</p></div>
+<div class="s"><div class="big">80%</div><p>Shorter QA cycles with local MCP and LLM testing agents, and 87% test coverage.</p></div>
+<div class="s"><div class="big">4 → 2s</div><p>Scan-to-invoice for 20 items went from 4 minutes to 2 seconds.</p></div>
+<div class="s"><div class="big">65,000+</div><p>Employees served by Daimler4You in Germany.</p></div>
 </div>
-
-<h2>Advisory and recognition</h2>
-<p>Invited technical advisor to DealShare, FundMyIndia and Third Wave Coffee. Daimler Star Award (2021), Product Innovation Award (2018) and Sapient Rockstar Award (2015).</p>
-<h2>Skills and education</h2>
-<p>Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Compose Multiplatform, Coroutines, Flow, Hilt, Room, Clean Architecture, Swift and SwiftUI.</p>
-<p class="mut">M.Tech, R.V. College of Engineering, 2010. Google Android Enterprise Associate.</p>
+<div class="ctl"><button id="play">Pause</button><div class="bar"><i id="fill"></i></div></div>
+</div>
+<section id="work"><h2>Selected work</h2>
+<div class="row r"><h3>KPN Farm Fresh<small>Consumer commerce</small></h3><p>Replaced a failing hybrid app (64% crash-free) in 5 weeks with Kotlin MVVM. It reached 1M+ downloads in 2.5 months and runs on Android API 21 and up.</p></div>
+<div class="row r"><h3>Shared platform SDKs<small>Analytics and device security</small></h3><p>One layer over MoEngage, Singular, CleverTap and AppsFlyer, plus runtime integrity monitoring for every product squad.</p></div>
+<div class="row r"><h3>Stores and last mile<small>Payments and hardware</small></h3><p>Integrated Pine Labs, Razorpay, Paytm, Ezetap, UPI and scanner-scales across 500+ stores, and eliminated fake-GPS payment fraud.</p></div>
+<div class="row r"><h3>IBO Home Building<small>Kotlin and SwiftUI</small></h3><p>Cut the APK from 27MB to 4MB with cold start under 450ms, for about 100K users.</p></div>
+<div class="row r"><h3>Daimler enterprise apps<small>AppFactory Center of Excellence</small></h3><p>Founded the CoE, supported 17+ apps, and solo-architected QuickBook for 53,000+ users.</p></div>
+<h2>Apps and products</h2>
+<p style="color:var(--mute);margin:-12px 0 24px">Mobile products across IBO, KPN and SAVOmart. Store artwork could not be retrieved from this environment; the cards use initials until app images are available.</p>
+<div class="apps">
+<article class="app"><div class="app-art" aria-hidden="true">IBO</div><div><h3>IBO-Home Building Megastore</h3><p>Consumer shopping</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ibo.android" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/in/app/ibo-home-building-megastore/id1615742928" target="_blank" rel="noopener">App Store</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">IS</div><div><h3>IStore</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ibo.lms" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">IE</div><div><h3>IBO Eagle</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ibo.eagle" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">IO</div><div><h3>IOps</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ibo.store" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">IP</div><div><h3>IBO Penguin Express POS</h3><p>Point of sale</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ibo.expresspos" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KF</div><div><h3>KPN Fresh: Best Priced Grocery</h3><p>Consumer grocery shopping</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.android" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/in/app/kpn-fresh-best-priced-grocery/id6467404944" target="_blank" rel="noopener">App Store</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KO</div><div><h3>Kops</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.kops" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KE</div><div><h3>KPN Eagle</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.eagle" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KF</div><div><h3>KPN Falcon</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.falcon" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KR</div><div><h3>Krider</h3><p>Delivery operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.krider" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KS</div><div><h3>Ksecurity</h3><p>Device security</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.ksecurity" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KS</div><div><h3>Kstore</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.store" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KP</div><div><h3>KPN Penguin Express POS</h3><p>Point of sale</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.kpn.expresspos" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">SE</div><div><h3>SAVO Eagle</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ebono.eagle" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">SS</div><div><h3>SAVOStore</h3><p>Store operations</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ebono.store" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">SP</div><div><h3>SAVOmart Penguin Express POS</h3><p>Point of sale</p><div class="app-links"><a href="https://play.google.com/store/apps/details?id=com.ebono.expresspos" target="_blank" rel="noopener">Google Play</a></div></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">IP</div><div><h3>IBO Penguin POS</h3><p>Linux point of sale · no store link provided</p></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">KP</div><div><h3>KPN Penguin POS</h3><p>Linux point of sale · no store link provided</p></div></article>
+<article class="app"><div class="app-art" aria-hidden="true">SP</div><div><h3>SAVOmart Penguin POS</h3><p>Linux point of sale · no store link provided</p></div></article>
+</div>
+</section>
+<section id="career"><h2>Career</h2>
+<div class="row r"><h3>EBO Mart<small>2021 to present</small></h3><p>Principal Engineer and Head of Mobile CoC, leading 11 engineers across Android, KMP, iOS and Flutter.</p></div>
+<div class="row r"><h3>Daimler AG<small>2016 to 2021</small></h3><p>Principal Consultant and CoE Technical Lead, working with teams in Germany, the US and Japan. Star Award, 2021.</p></div>
+<div class="row r"><h3>Sapient<small>2010 to 2015</small></h3><p>Mobile SME for McDonald’s, Target, Meijer and JCPenney. Sapient Rockstar Award, 2015.</p></div>
+<div class="row r"><h3>Skills<small>And education</small></h3><p>Kotlin, Java, Jetpack Compose, KMP, Coroutines, Hilt, Room, Swift, OAuth 2.0, MCP and LLM agents. M.Tech., R.V. College of Engineering. Google Android Enterprise Associate.</p></div>
+</section>
 </main>
-<footer id="contact">
-<h2>Hiring for mobile platform leadership?</h2>
-<p>Email me about architect, principal engineer and engineering leadership roles.</p>
-<p><a href="mailto:mahesh.rampuram@gmail.com">mahesh.rampuram@gmail.com</a></p>
-<p><a href="https://linkedin.com/in/mahesh-rampuram" target="_blank" rel="noopener">linkedin.com/in/mahesh-rampuram</a></p>
-</footer>
+<footer class="w" id="contact"><h2 class="r">Let’s talk about your mobile platform</h2>
+<p><a href="mailto:mahesh.rampuram@gmail.com">mahesh.rampuram@gmail.com</a><br><a href="https://linkedin.com/in/mahesh-rampuram" target="_blank" rel="noopener">linkedin.com/in/mahesh-rampuram</a></p></footer>
 <script>
-const S=[["99.9%","Crash-free sessions after a 5-week native Kotlin rebuild, up from 64%."],["1M+","Downloads in 2.5 months, rated 4.9★."],["500+","Partner stores served by payment and device integrations."],["80%","Shorter QA cycles with LLM test agents."],["17+","Apps delivered through a global Center of Excellence."]];
-const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let i=0,on=!still;
-function show(){$('stat').textContent=S[i][0];$('cap').textContent=S[i][1];for(const [id,c] of [['slide','in'],['bar','run']]){const e=$(id);e.classList.remove(c);void e.offsetWidth;e.classList.add(c)}}
-function next(){i=(i+1)%S.length;show()}
-$('bar').addEventListener('animationend',next);
-function label(){$('play').textContent=still?'Next highlight':on?'Pause reel':'Play reel';$('reel').classList.toggle('off',!on)}
-$('play').onclick=()=>{if(still)return next();on=!on;label()};
-label();show();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('hide');io.unobserve(e.target)}}));
-if(!still)document.querySelectorAll('.rv').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('hide');io.observe(e)}});
-function line(){const r=$('path').getBoundingClientRect();$('fill').style.transform='scaleY('+Math.max(0,Math.min(1,(innerHeight*.75-r.top)/r.height))+')'}
-addEventListener('scroll',line,{passive:true});line();
-</script>
-</body>
-</html>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});
+document.querySelectorAll('.r').forEach(e=>io.observe(e));
+addEventListener('scroll',()=>{const d=document.documentElement;prog.style.transform=`scaleX(${scrollY/(d.scrollHeight-innerHeight||1)})`},{passive:true});
+const s=[...document.querySelectorAll('.s')];let i=0,t=0,on=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const label=()=>play.textContent=on?'Pause':'Play';label();
+play.onclick=()=>{on=!on;label()};
+setInterval(()=>{if(!on)return;t+=1;if(t>=35){t=0;s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')}fill.style.width=(i*35+t)/(s.length*35)*100+'%'},100);
+</script></body></html>
