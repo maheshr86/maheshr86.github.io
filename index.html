@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahesh Rampuram, Principal Android Architect</title>
+<meta name="claude:search" content="Portfolio website of Mahesh Rampuram, Principal Android Architect. It has a monogram logo, an animated highlights reel, selected work, a career timeline and contact links, with scroll animations.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9ff;--ink:#141b3c;--mut:#515a7d;--line:#d5dbf0;--ac:#3346d3;--sun:#ffb629;--reel:#141b3c;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1430;--ink:#eef1ff;--mut:#aab2d6;--line:#2b356a;--ac:#9aa8ff;--reel:#232e78}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1430;--ink:#eef1ff;--mut:#aab2d6;--line:#2b356a;--ac:#9aa8ff;--reel:#232e78}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Sora,system-ui,sans-serif}
+main,nav,footer{max-width:60rem;margin:auto;padding:0 1.25rem}
+a{color:var(--ac)}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;gap:1rem;flex-wrap:wrap}
+nav a{margin-left:1rem;text-decoration:none}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1.02;letter-spacing:-.04em;margin:3rem 0 1rem}
+h2{font-size:1.8rem;letter-spacing:-.02em;margin:5rem 0 1.5rem}
+h3{margin:0;font-size:1.1rem}
+p{max-width:40rem;margin:.5rem 0}
+.mut{color:var(--mut)}
+.btn{display:inline-block;background:var(--ac);color:var(--bg);padding:.7rem 1.2rem;border-radius:.4rem;text-decoration:none;margin:1rem .5rem 0 0}
+#reel{margin-top:3.5rem;background:var(--reel);color:var(--on);border-radius:1rem;min-height:19rem;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+#stat{font-size:clamp(3rem,13vw,7rem);font-weight:800;line-height:1;color:var(--sun)}
+.in{animation:in .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(2rem)}}
+#bar{height:4px;background:var(--sun);width:0;margin:1.5rem 0 .8rem}
+#bar.run{animation:fill 3.5s linear forwards}
+@keyframes fill{to{width:100%}}
+#reel.off #bar{animation-play-state:paused}
+button{align-self:flex-start;font:inherit;background:none;color:var(--on);border:1px solid var(--on);border-radius:.4rem;padding:.3rem 1rem;cursor:pointer}
+.row{border-top:1px solid var(--line);padding:1.4rem 0}
+#path{position:relative;padding-left:1.5rem}
+#path:before,#fill{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--line)}
+#fill{background:var(--sun);transform-origin:top;transform:scaleY(0)}
+.hide{opacity:0;transform:translateY(1.5rem)}
+.rv{transition:opacity .6s,transform .6s}
+footer{padding-top:2rem;padding-bottom:4rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+<svg width="56" height="44" viewBox="0 0 56 44" role="img" aria-label="Mahesh Rampuram logo"><path d="M4 38V8l12 16L28 8v30M28 8h12a9 9 0 010 18H28m10 0l13 12" fill="none" stroke="var(--ac)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="7" r="4" fill="var(--sun)"/></svg>
+<div><a href="#work">Work</a><a href="#career">Career</a><a href="#contact">Contact</a></div>
+</nav>
+<main>
+<h1>Mahesh<br>Rampuram</h1>
+<p>Principal Android Architect in Bengaluru. I build Android apps, shared SDKs and the teams that ship them.</p>
+<p class="mut">16+ years of experience, including 10+ leading multi-disciplinary teams.</p>
+<a class="btn" href="#contact">Contact me</a>
+
+<section id="reel" aria-label="Highlights reel">
+<div id="slide"><div id="stat">99.9%</div><p id="cap">Crash-free sessions after a 5-week native Kotlin rebuild, up from 64%.</p></div>
+<div><div id="bar"></div><button id="play" type="button">Pause reel</button></div>
+</section>
+
+<h2 id="work">Selected work</h2>
+<div class="row rv"><h3>A consumer app that kept crashing</h3><p><b>Problem:</b> A hybrid app was 64% crash-free and took 3 seconds to launch.</p><p><b>What I did:</b> Led a 5-week rebuild in native Kotlin with MVVM, supporting Android API 21 and up.</p><p><b>Result:</b> 99.9% crash-free sessions, 1M+ downloads in 2.5 months and a 4.9★ rating.</p></div>
+<div class="row rv"><h3>Every squad integrating the same SDKs</h3><p><b>Problem:</b> Product teams repeated analytics and security integration work.</p><p><b>What I did:</b> Architected shared analytics, attribution and device security SDKs.</p><p><b>Result:</b> 60–70% less duplicate integration effort.</p></div>
+<div class="row rv"><h3>Slow checkout and payment fraud</h3><p><b>Problem:</b> Store and delivery flows depended on many partner systems.</p><p><b>What I did:</b> Led integrations with Pine Labs, Razorpay, Paytm, Ezetap, UPI and scanner-scales across 500+ stores.</p><p><b>Result:</b> A 20-item scan-to-invoice fell from 4 minutes to 2 seconds, and fake-GPS delivery fraud was eliminated.</p></div>
+<div class="row rv"><h3>QA holding back releases</h3><p><b>Problem:</b> Testing cycles were long.</p><p><b>What I did:</b> Led the build of a local MCP server and LLM test agent pipeline with context guardrails.</p><p><b>Result:</b> 87% automated test coverage and 80% shorter QA cycles.</p></div>
+<div class="row rv"><h3>Mobile standards across countries</h3><p><b>Problem:</b> Daimler teams in Germany, the US and Japan needed a shared way to build and release.</p><p><b>What I did:</b> Founded the AppFactory Center of Excellence and architected Daimler4You.</p><p><b>Result:</b> 17+ apps supported, with Daimler4You serving 65,000+ employees.</p></div>
+
+<h2 id="career">Career</h2>
+<div id="path"><span id="fill"></span>
+<div class="row rv"><h3>Principal Engineer and Head of Mobile CoC, EBO Mart</h3><p class="mut">August 2021 to present. Leading 11 engineers across Android, iOS and Flutter.</p></div>
+<div class="row rv"><h3>Principal Consultant, Daimler AG</h3><p class="mut">January 2016 to July 2021. Founded the AppFactory Center of Excellence, delivering 17+ apps.</p></div>
+<div class="row rv"><h3>Mobile Solutions L2, Sapient</h3><p class="mut">July 2010 to December 2015. Retail mobile systems in Bengaluru and Minneapolis.</p></div>
+</div>
+
+<h2>Advisory and recognition</h2>
+<p>Invited technical advisor to DealShare, FundMyIndia and Third Wave Coffee. Daimler Star Award (2021), Product Innovation Award (2018) and Sapient Rockstar Award (2015).</p>
+<h2>Skills and education</h2>
+<p>Kotlin, Java, Jetpack Compose, Kotlin Multiplatform, Compose Multiplatform, Coroutines, Flow, Hilt, Room, Clean Architecture, Swift and SwiftUI.</p>
+<p class="mut">M.Tech, R.V. College of Engineering, 2010. Google Android Enterprise Associate.</p>
+</main>
+<footer id="contact">
+<h2>Hiring for mobile platform leadership?</h2>
+<p>Email me about architect, principal engineer and engineering leadership roles.</p>
+<p><a href="mailto:mahesh.rampuram@gmail.com">mahesh.rampuram@gmail.com</a></p>
+<p><a href="https://linkedin.com/in/mahesh-rampuram" target="_blank" rel="noopener">linkedin.com/in/mahesh-rampuram</a></p>
+</footer>
+<script>
+const S=[["99.9%","Crash-free sessions after a 5-week native Kotlin rebuild, up from 64%."],["1M+","Downloads in 2.5 months, rated 4.9★."],["500+","Partner stores served by payment and device integrations."],["80%","Shorter QA cycles with LLM test agents."],["17+","Apps delivered through a global Center of Excellence."]];
+const $=id=>document.getElementById(id),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let i=0,on=!still;
+function show(){$('stat').textContent=S[i][0];$('cap').textContent=S[i][1];for(const [id,c] of [['slide','in'],['bar','run']]){const e=$(id);e.classList.remove(c);void e.offsetWidth;e.classList.add(c)}}
+function next(){i=(i+1)%S.length;show()}
+$('bar').addEventListener('animationend',next);
+function label(){$('play').textContent=still?'Next highlight':on?'Pause reel':'Play reel';$('reel').classList.toggle('off',!on)}
+$('play').onclick=()=>{if(still)return next();on=!on;label()};
+label();show();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('hide');io.unobserve(e.target)}}));
+if(!still)document.querySelectorAll('.rv').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('hide');io.observe(e)}});
+function line(){const r=$('path').getBoundingClientRect();$('fill').style.transform='scaleY('+Math.max(0,Math.min(1,(innerHeight*.75-r.top)/r.height))+')'}
+addEventListener('scroll',line,{passive:true});line();
+</script>
+</body>
+</html>
